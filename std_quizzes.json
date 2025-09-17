@@ -1,0 +1,316 @@
+[
+    [
+        {
+            "id": "q_0",
+            "prompt": "_____ your own word(s) for the blank (op onal step).",
+            "options": [
+                "text",
+                "defini",
+                "Select",
+                "vely"
+            ],
+            "answer": "Select",
+            "metadata": {
+                "source_sentence": "Select your own word(s) for the blank (op onal step)."
+            }
+        },
+        {
+            "id": "q_1",
+            "prompt": "A er iden fying the clue word(s) in the \n_____ and the rela onship, come up with your own word(s) for the blank.",
+            "options": [
+                "sentence",
+                "nua",
+                "are",
+                "ple"
+            ],
+            "answer": "sentence",
+            "metadata": {
+                "source_sentence": "A er iden fying the clue word(s) in the \nsentence and the rela onship, come up with your own word(s) for the blank."
+            }
+        },
+        {
+            "id": "q_2",
+            "prompt": "_____ at the answer choices and pick the one that best matches.",
+            "options": [
+                "mul",
+                "Look",
+                "recommend",
+                "come"
+            ],
+            "answer": "Look",
+            "metadata": {
+                "source_sentence": "Look at the answer choices and pick the one that best matches."
+            }
+        },
+        {
+            "id": "q_3",
+            "prompt": "_____ you selected your own word, \nselect the answer choice that best matches your word(s).",
+            "options": [
+                "If",
+                "using",
+                "pick",
+                "guess"
+            ],
+            "answer": "If",
+            "metadata": {
+                "source_sentence": "If you selected your own word, \nselect the answer choice that best matches your word(s)."
+            }
+        },
+        {
+            "id": "q_4",
+            "prompt": "_____ you are stuck between answer choices, eliminate words that you know are incorrect.",
+            "options": [
+                "If",
+                "phrase",
+                "iden",
+                "eliminate"
+            ],
+            "answer": "If",
+            "metadata": {
+                "source_sentence": "If you are stuck between answer choices, eliminate words that you know are incorrect."
+            }
+        }
+    ],
+    [
+        {
+            "id": "q_0",
+            "prompt": "_____ doesn\u2019t mean that male mutation bias doesn\u2019t exist in humans, just that some women have faster mutation rates and some men have slightly slower ones.",
+            "options": [
+                "copying",
+                "That",
+                "researchers",
+                "three"
+            ],
+            "answer": "That",
+            "metadata": {
+                "source_sentence": "That doesn\u2019t mean that male mutation bias doesn\u2019t exist in humans, just that some women have faster mutation rates and some men have slightly slower ones."
+            }
+        },
+        {
+            "id": "q_1",
+            "prompt": "_____ average, men still rack up more DNA changes per generation than women do.",
+            "options": [
+                "humans",
+                "On",
+                "much",
+                "make"
+            ],
+            "answer": "On",
+            "metadata": {
+                "source_sentence": "On average, men still rack up more DNA changes per generation than women do."
+            }
+        },
+        {
+            "id": "q_2",
+            "prompt": "The reason for the _____ in mutation rate is unclear.",
+            "options": [
+                "variation",
+                "chemical",
+                "rate",
+                "would"
+            ],
+            "answer": "variation",
+            "metadata": {
+                "source_sentence": "The reason for the variation in mutation rate is unclear."
+            }
+        },
+        {
+            "id": "q_3",
+            "prompt": "_____ factors may make some people more prone to getting mutations or could beef up mutation-fixing machinery in others.",
+            "options": [
+                "similar",
+                "results",
+                "Genetic",
+                "sure"
+            ],
+            "answer": "Genetic",
+            "metadata": {
+                "source_sentence": "Genetic factors may make some people more prone to getting mutations or could beef up mutation-fixing machinery in others."
+            }
+        },
+        {
+            "id": "q_4",
+            "prompt": "_____ factors and the age of the parents at the child\u2019s conception might also influence the mutation rate, says Peter Keightley, an evolutionary geneticist at the University of Edinburgh.",
+            "options": [
+                "process",
+                "Environmental",
+                "evolutionary",
+                "there"
+            ],
+            "answer": "Environmental",
+            "metadata": {
+                "source_sentence": "Environmental factors and the age of the parents at the child\u2019s conception might also influence the mutation rate, says Peter Keightley, an evolutionary geneticist at the University of Edinburgh."
+            }
+        }
+    ],
+    [
+        {
+            "id": "q_0",
+            "prompt": "_____, one can even see this tendency at work in the broad movements of history.",
+            "options": [
+                "Occasionally",
+                "with",
+                "immense",
+                "life"
+            ],
+            "answer": "Occasionally",
+            "metadata": {
+                "source_sentence": "Occasionally, one can even see this tendency at work in the broad movements of history."
+            }
+        },
+        {
+            "id": "q_1",
+            "prompt": "Among its many causes, the _____ financial meltdown was precipitated by the collapse of an epic housing bubble stoked by the machinations of financiers and the ignorance of consumers.",
+            "options": [
+                "2008",
+                "but",
+                "people",
+                "outlines"
+            ],
+            "answer": "2008",
+            "metadata": {
+                "source_sentence": "Among its many causes, the 2008 financial meltdown was precipitated by the collapse of an epic housing bubble stoked by the machinations of financiers and the ignorance of consumers."
+            }
+        },
+        {
+            "id": "q_2",
+            "prompt": "And recent research suggests that many _____\u2019 financial ignorance is of the inappropriately confident variety.",
+            "options": [
+                "financiers",
+                "Americans",
+                "put",
+                "bubble"
+            ],
+            "answer": "Americans",
+            "metadata": {
+                "source_sentence": "And recent research suggests that many Americans\u2019 financial ignorance is of the inappropriately confident variety."
+            }
+        },
+        {
+            "id": "q_3",
+            "prompt": "In _____, the National Financial Capability Study, conducted by the Financial Industry Regulatory Authority (with the U.S. Treasury), asked roughly 25,000 respondents to rate their own financial knowledge, and then went on to measure their actual financial literacy.",
+            "options": [
+                "broad",
+                "the",
+                "scratch",
+                "2012"
+            ],
+            "answer": "2012",
+            "metadata": {
+                "source_sentence": "In 2012, the National Financial Capability Study, conducted by the Financial Industry Regulatory Authority (with the U.S. Treasury), asked roughly 25,000 respondents to rate their own financial knowledge, and then went on to measure their actual financial literacy."
+            }
+        },
+        {
+            "id": "q_4",
+            "prompt": "_____ our genius for creative storytelling, combined with our inability to detect our own ignorance, can sometimes lead to situations that are embarrassing, unfortunate, or downright dangerous\u2014especially in a technologically advanced, complex democratic society that occasionally invests mistaken popular beliefs with immense destructive power (See: crisis, financial; war, Iraq).",
+            "options": [
+                "But",
+                "inability",
+                "they",
+                "about"
+            ],
+            "answer": "But",
+            "metadata": {
+                "source_sentence": "But our genius for creative storytelling, combined with our inability to detect our own ignorance, can sometimes lead to situations that are embarrassing, unfortunate, or downright dangerous\u2014especially in a technologically advanced, complex democratic society that occasionally invests mistaken popular beliefs with immense destructive power (See: crisis, financial; war, Iraq)."
+            }
+        }
+    ],
+    [
+        {
+            "id": "q_0",
+            "prompt": "Select your own word(s) for the blank (op onal step).",
+            "answer": "Select",
+            "metadata": {
+                "source_sentence": "Select your own word(s) for the blank (op onal step)."
+            }
+        },
+        {
+            "id": "q_1",
+            "prompt": "A er iden fying the clue word(s) in the \nsentence and the rela onship, come up with your own word(s) for the blank.",
+            "answer": "sentence",
+            "metadata": {
+                "source_sentence": "A er iden fying the clue word(s) in the \nsentence and the rela onship, come up with your own word(s) for the blank."
+            }
+        },
+        {
+            "id": "q_2",
+            "prompt": "Look at the answer choices and pick the one that best matches.",
+            "answer": "Look",
+            "metadata": {
+                "source_sentence": "Look at the answer choices and pick the one that best matches."
+            }
+        }
+    ],
+    [
+        {
+            "id": "q_0",
+            "prompt": "_____ of the way we are built, and because of the way we learn from our environment, we are all engines of misbelief.",
+            "options": [
+                "Because",
+                "get",
+                "and",
+                "destructive"
+            ],
+            "answer": "Because",
+            "metadata": {
+                "source_sentence": "Because of the way we are built, and because of the way we learn from our environment, we are all engines of misbelief."
+            }
+        },
+        {
+            "id": "q_1",
+            "prompt": "And the better we understand how our wonderful yet kludge-ridden, _____ Goldberg engine works, the better we\u2014as individuals and as a society\u2014can harness it to navigate toward a more objective understanding of the truth.",
+            "options": [
+                "situations",
+                "age",
+                "advanced",
+                "Rube"
+            ],
+            "answer": "Rube",
+            "metadata": {
+                "source_sentence": "And the better we understand how our wonderful yet kludge-ridden, Rube Goldberg engine works, the better we\u2014as individuals and as a society\u2014can harness it to navigate toward a more objective understanding of the truth."
+            }
+        },
+        {
+            "id": "q_2",
+            "prompt": "_____ our genius for creative storytelling, combined with our inability to detect our own ignorance, can sometimes lead to situations that are embarrassing, unfortunate, or downright dangerous\u2014especially in a technologically advanced, complex democratic society that occasionally invests mistaken popular beliefs with immense destructive power (See: crisis, financial; war, Iraq).",
+            "options": [
+                "into",
+                "But",
+                "ignorance",
+                "that"
+            ],
+            "answer": "But",
+            "metadata": {
+                "source_sentence": "But our genius for creative storytelling, combined with our inability to detect our own ignorance, can sometimes lead to situations that are embarrassing, unfortunate, or downright dangerous\u2014especially in a technologically advanced, complex democratic society that occasionally invests mistaken popular beliefs with immense destructive power (See: crisis, financial; war, Iraq)."
+            }
+        },
+        {
+            "id": "q_3",
+            "prompt": "_____ the humorist Josh Billings once put it, \u201cIt ain\u2019t what you don\u2019t know that gets you into trouble.",
+            "options": [
+                "As",
+                "combined",
+                "because",
+                "recognizers"
+            ],
+            "answer": "As",
+            "metadata": {
+                "source_sentence": "As the humorist Josh Billings once put it, \u201cIt ain\u2019t what you don\u2019t know that gets you into trouble."
+            }
+        },
+        {
+            "id": "q_4",
+            "prompt": "_____\u2019s what you know for sure that just ain\u2019t so.\u201d (Ironically, one thing many people \u201cknow\u201d about this quote is that it was first uttered by Mark Twain or Will Rogers\u2014which just ain\u2019t so.)",
+            "options": [
+                "but",
+                "crisis",
+                "It",
+                "misleading"
+            ],
+            "answer": "It",
+            "metadata": {
+                "source_sentence": "It\u2019s what you know for sure that just ain\u2019t so.\u201d (Ironically, one thing many people \u201cknow\u201d about this quote is that it was first uttered by Mark Twain or Will Rogers\u2014which just ain\u2019t so.)"
+            }
+        }
+    ]
+]
